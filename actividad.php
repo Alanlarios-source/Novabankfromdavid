@@ -14,7 +14,6 @@ require_once __DIR__ . '/partials/navbar.php';
   </div>
 
   <div class="p-3 p-lg-4">
-    <!-- Tabs Semana / Mes / Año -->
     <div class="nb-segmented mb-4">
       <button type="button" class="nb-segmented-btn">Semana</button>
       <button type="button" class="nb-segmented-btn active">Mes</button>
@@ -75,13 +74,13 @@ require_once __DIR__ . '/partials/navbar.php';
           <div class="d-flex justify-content-between align-items-center mb-3">
             <h6 class="fw-bold mb-0">Movimientos</h6>
             <select id="filterMovementType" class="form-select form-select-sm border-0 bg-light" style="width: auto;">
-              <option value="all">Filtrar</option>
-              <option value="gasto">Gastos</option>
-              <option value="ingreso">Ingresos</option>
+              <option value="all">Todos</option>
+              <option value="ingreso">Depósitos / Ingresos</option>
+              <option value="gasto">Transferencias / Gastos</option>
             </select>
           </div>
 
-          <div class="d-flex flex-column">
+          <div id="movementsListContainer" class="d-flex flex-column">
             <div class="movement-item d-flex justify-content-between align-items-center py-3 border-bottom" data-type="gasto">
               <div class="d-flex align-items-center gap-3">
                 <span class="rounded-3 fw-bold text-white d-inline-flex align-items-center justify-content-center" style="width: 42px; height: 42px; background: #dc2626;">N</span>

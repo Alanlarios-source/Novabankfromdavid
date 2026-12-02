@@ -41,7 +41,7 @@ require_once __DIR__ . '/partials/navbar.php';
           </a>
         </div>
         <div class="col-3">
-          <a href="transferencias.php" class="text-decoration-none text-dark d-block">
+          <a href="depositos.php" class="text-decoration-none text-dark d-block">
             <span class="nb-action-circle mb-2"><i class="bi bi-download"></i></span>
             <div class="fw-semibold" style="font-size: 0.8rem;">Ingresar</div>
           </a>

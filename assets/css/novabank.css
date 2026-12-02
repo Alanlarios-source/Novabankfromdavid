@@ -34,7 +34,7 @@ body {
   color: #9ae632;
 }
 
-/* Órbitas y círculos 100% estáticos (sin animación) */
+/* Órbitas y círculos 100% estáticos (sin animación ni movimiento) */
 .nb-orbit-stage {
   position: relative;
   width: 100%;
@@ -104,7 +104,7 @@ body {
   z-index: 3;
 }
 
-/* Panel oscuro de Login (Figma) */
+/* Panel oscuro de Login */
 .nb-login-dark-panel {
   background-color: #050505;
   border-radius: 26px;
@@ -140,7 +140,7 @@ body {
   pointer-events: none;
 }
 
-/* Inputs y botones estilo Figma */
+/* Inputs y botones */
 .nb-input {
   background-color: #f4f4f5;
   border: 1.5px solid transparent;
@@ -357,7 +357,7 @@ body {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23b4f056'/%3e%3c/svg%3e");
 }
 
-/* Segmented tabs (Virtual/Física y Semana/Mes/Año) */
+/* Segmented tabs (Cliente/Admin, Virtual/Física y Semana/Mes/Año) */
 .nb-segmented {
   background-color: #f4f4f5;
   border-radius: 14px;
@@ -437,6 +437,50 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+/* Frecuentes y teclado numérico en Transferir */
+.nb-freq-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--nb-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+}
+
+.frequent-contact.active .nb-freq-avatar {
+  border-color: var(--nb-black);
+}
+
+.nb-keypad-btn {
+  width: 100%;
+  padding: 0.75rem 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--nb-black);
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+}
+
+.nb-keypad-btn:hover {
+  background-color: #f4f4f5;
+}
+
+/* Tarjetas de clientes en Panel Admin */
+.admin-client-item {
+  background-color: #f7f7f8;
+  border: 1.5px solid transparent;
+}
+
+.admin-client-item.active {
+  background-color: #ecfccb;
+  border-color: #d9f99d;
 }
 
 /* Barra inferior móvil */
